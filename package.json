@@ -1,0 +1,16 @@
+{
+  "name": "helloworld-node",
+  "version": "1.0.0",
+  "description": "Hello World！我是【fengyibo】，我的第一个 AI 开发的网站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["nodejs", "helloworld", "ai"],
+  "author": "fengyibo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
